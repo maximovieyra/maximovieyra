@@ -2,21 +2,24 @@
 
 Estudiante de **Ingeniería en Inteligencia Artificial** en la Universidad de Palermo, Buenos Aires.
 
-Me especializo en construir automatizaciones y bots que resuelven problemas reales — desde abrir un portón con una llamada telefónica hasta automatizar compras online.
+Me especializo en construir automatizaciones y bots que resuelven problemas reales — desde gestionar las compras del super por WhatsApp hasta abrir un portón con una llamada telefónica.
 
 ## Lo que hago
 
-- **Bots** — Telegram, WhatsApp, Discord. Integración con APIs, webhooks, IoT.
-- **Automatizaciones con IA** — Web scraping, procesamiento de datos, chatbots inteligentes.
-- **Backend en Python** — Flask, APIs REST, deploys en la nube.
+- **Bots con IA** — WhatsApp, Telegram, Discord. NLP, clasificación de intenciones, transcripción de audio.
+- **Automatizaciones** — Web scraping, integración con APIs, procesamiento de datos.
+- **Backend** — Node.js, Python, Flask, Express, SQLite, deploy en la nube.
 
 ## Proyectos destacados
 
-🚪 **[porton-bot](https://github.com/maximovieyra/porton-bot)** — Bot que abre el portón del edificio con una llamada o WhatsApp. Twilio + eWeLink + Flask, deployado en Render.
+🛒 **[SuperBot](https://github.com/maximovieyra/compras_bot)** — Bot de WhatsApp con IA para gestionar la lista de compras familiar. Integra búsqueda en Carrefour, generación de recetas, planificación semanal, transcripción de audios, y armado automático de carrito. Node.js + OpenRouter + Groq + VTEX API.
+
+🚪 **[Portón Bot](https://github.com/maximovieyra/porton-bot)** — Bot que abre el portón del edificio con una llamada o WhatsApp. Twilio + eWeLink + Flask, deployado en Render.
 
 ## Tech
 
-`Python` · `Flask` · `SQL` · `Git` · `Twilio` · `APIs REST` · `Web Scraping` · `Linux`
+`Node.js` · `Python` · `Flask` · `Express` · `SQLite` · `Git` · `Twilio` · `VTEX API` · `OpenRouter` · `Groq/Whisper` · `APIs REST` · `Web Scraping`
 
+---
 
 *Disponible para proyectos freelance de automatización y desarrollo con IA.*
